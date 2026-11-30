@@ -38,3 +38,5 @@ vless://978d2a58-bd01-4b61-b953-dc8e66728460@hw8.iranichergh.com:993?path=/&secu
 vless://978d2a58-bd01-4b61-b953-dc8e66728460@hw8.iranichergh.com:993?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=hw8.iranichergh.com.#vpnbaz
 vless://978d2a58-bd01-4b61-b953-dc8e66728460@hw8.iranichergh.com:993?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=hw8.iranichergh.com.#✅  @vistav2ray کانال ما ✅
 vless://e6d41d6f-d58a-7650-bba4-d7f0dde3ba4d@64.49.38.6:993?fp=chrome&flow=xtls-rprx-vision&pbk=JeVpfwIwteGa8xfysPJUzrbHgmOPyLGomRqyH8Pi7W0&encryption=none&security=reality&sni=download.nvidia.com&type=tcp&headerType=none#@v2rayng3
+vless://52406fc7-b008-4985-8de1-4bc43b2b873a@hw7.jirjirakirani.com:993?encryption=none&security=tls&sni=hw7.jirjirakirani.com.&fp=chrome&alpn=http%2F1.1&type=ws&host=hw7.jirjirakirani.com.&path=%2F#qol_080
+vless://52406fc7-b008-4985-8de1-4bc43b2b873a@hw7.jirjirakirani.com:993?encryption=none&security=tls&sni=hw7.jirjirakirani.com.&fp=chrome&type=ws&host=hw7.jirjirakirani.com.&path=%2F#qol_081
