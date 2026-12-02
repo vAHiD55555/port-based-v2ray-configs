@@ -1,1 +1,3 @@
-vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8449?encryption=none&fp=chrome&security=tls&serviceName=Arma2ra&sni=arma2ra.ru&type=grpc#🐉42@oneclickvpnkeys
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8449?encryption=none&security=tls&sni=arma2ra.ru&fp=ios&type=grpc&authority=&serviceName=Arma2ra&mode=gun#q_155
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8449?encryption=none&security=tls&sni=arma2ra.ru&fp=edge&type=grpc&authority=&serviceName=Arma2ra&mode=gun#q_156
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8449?encryption=none&security=tls&sni=arma2ra.ru&fp=firefox&type=grpc&authority=&serviceName=Arma2ra&mode=gun#q_157

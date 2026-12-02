@@ -1,0 +1,2 @@
+vless://0c38a108-ce01-478a-bb0d-7e8d7956a3a2@85.189.89.168:20087?flow=xtls-rprx-vision&security=reality&sni=www.paypal.com&fp=chrome&pbk=HsjWALtbHmbLiZo-u8gXc1ESXfBy-qBt8GYgaXPNWHc&encryption=none&type=tcp#@VPsave
+vless://628cd8f8-ee09-4e79-8f3b-d7e8787a1d88@38.207.177.206:20087?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.paypal.com&fp=firefox&pbk=lXnyL6nDhuuADH9PltHYIFDjlQrJFP67EsbLYfcJywM&type=tcp&headerType=none#q_087
