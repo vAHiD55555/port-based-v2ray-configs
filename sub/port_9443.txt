@@ -15,4 +15,4 @@ vless://7a46821a-fbd6-36e8-6a92-31b25d114920@demsn.welnax.ir:9443?security=tls&a
 vless://8ff2bb44-990f-4a51-93c5-125f9b00accd@77.110.127.191:9443?path=/pourya&security=none&encryption=none&type=ws#TEL;Father_vpn
 vless://ff6d2dda-7b90-404e-9951-34b3124bfdfa@194.150.166.228:9443?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=storage.yandexcloud.net&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=ad20d2ba#@Tarkahodeh 🏴󠁧󠁢󠁷󠁬󠁳󠁿
 vless://7a46821a-fbd6-36e8-6a92-31b25d114920@demsn.welnax.ir:9443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=demsn.welnax.ir&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#qol_003
-trojan://LYaEYwjN8LjWTRJdCCTzW7V6gK7atJVu@de-1.hysteria.ltd:9443?security=tls&sni=de-1.hysteria.ltd#%F0%9F%87%A9%F0%9F%87%AADE-94.103.173.70-1033
+trojan://LYaEYwjN8LjWTRJdCCTzW7V6gK7atJVu@de-1.hysteria.ltd:9443?security=tls&sni=de-1.hysteria.ltd#%F0%9F%87%A9%F0%9F%87%AADE-94.103.173.70-0988
