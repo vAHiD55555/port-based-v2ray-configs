@@ -18,14 +18,13 @@ trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&alpn=ht
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&alpn=http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fr.pipewer.com#@pass_net 3
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&alpn=http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fr.pipewer.com#@pass_net 4
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&sni=fr.pipewer.com&fp=chrome&alpn=http/1.1&type=tcp&headerType=none#Channel : @Daily_Configs
-trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&alpn=h2&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=159.194.246.98#ШӘЩ„ЪҜШұШ§Щ… MTMVPN-11
-trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=/&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#рҹ”° @prrofile_purple (ШӘЩ„ЪҜШұШ§Щ…)
-trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@136.176.67.243:8443?security=tls&alpn=http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fr.pipewer.com#ШӘЩ„ЪҜШұШ§Щ… MTMVPN-13
-trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@185.141.60.248:8443?alpn=h2,http/1.1&fp=chrome&sni=bg.cloudload.org#рҹҡ№45@oneclickvpnkeys
-trojan://aQRciry3QFc6pQpyb2NhH7l5Mc9SPJRT@176.65.151.85:8443?security=reality&pbk=0wk-oMUSX2Qk044K1dpEac4X3MX-TrGzUaZi66zkDXI&headerType=&fp=chrome&type=tcp&sni=www.yahoo.com&sid=37829ba2#@v2ray313 Ъ©Ш§ЩҶШ§Щ„Щ…ЩҲЩҶ рҹӨҳ
-trojan://auto@iranserver.com:8443?path=/@Azarakhsh_Proxy?ed=2560&security=tls&alpn=http/1.1&host=tg.cmliussss.us.kg&fp=chrome&type=ws&sni=tg.cmliussss.us.kg#рҹ©ө+@Azarakhsh_Proxy+рҹ©·
-trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#рҹҮЁрҹҮҰ Join+Telegram:@Farah_VPN рҹҮЁрҹҮҰ
-trojan://mUp5fKAYD7yCdK0toNA-Ve3PtH5bg7a2@64.188.107.131:8443?sni=flf.serverstats.ru&security=tls&alpn=h2,http/1.1&type=tcp&fp=chrome&headerType=none&allowInsecure=0&insecure=0#AhmadV2ray рҹҮ«рҹҮ®
+trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&alpn=h2&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=159.194.246.98#تلگرام MTMVPN-11
+trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=/&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#🔰 @prrofile_purple (تلگرام)
+trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@136.176.67.243:8443?security=tls&alpn=http/1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=fr.pipewer.com#تلگرام MTMVPN-13
+trojan://aQRciry3QFc6pQpyb2NhH7l5Mc9SPJRT@176.65.151.85:8443?security=reality&pbk=0wk-oMUSX2Qk044K1dpEac4X3MX-TrGzUaZi66zkDXI&headerType=&fp=chrome&type=tcp&sni=www.yahoo.com&sid=37829ba2#@v2ray313 کانالمون 🤘
+trojan://auto@iranserver.com:8443?path=/@Azarakhsh_Proxy?ed=2560&security=tls&alpn=http/1.1&host=tg.cmliussss.us.kg&fp=chrome&type=ws&sni=tg.cmliussss.us.kg#🩵+@Azarakhsh_Proxy+🩷
+trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦
+trojan://mUp5fKAYD7yCdK0toNA-Ve3PtH5bg7a2@64.188.107.131:8443?sni=flf.serverstats.ru&security=tls&alpn=h2,http/1.1&type=tcp&fp=chrome&headerType=none&allowInsecure=0&insecure=0#AhmadV2ray 🇫🇮
 trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?security=tls&sni=jiangjc.pages.dev&type=ws&path=/&Host=jiangjc.pages.dev#%F0%9F%8F%81RELAY-172.64.146.66-0526
 trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@104.18.43.29:8443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#%F0%9F%8F%81RELAY-104.18.43.29-0873
 trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.148.165:8443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#%F0%9F%8F%81RELAY-172.64.148.165-0881
