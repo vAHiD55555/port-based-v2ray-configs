@@ -14,4 +14,4 @@ vless://8ff2bb44-990f-4a51-93c5-125f9b00accd@77.110.127.191:9443?path=/pourya&se
 vless://ff6d2dda-7b90-404e-9951-34b3124bfdfa@194.150.166.228:9443?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=storage.yandexcloud.net&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=ad20d2ba#@Tarkahodeh 🏴󠁧󠁢󠁷󠁬󠁳󠁿
 vless://06285b43-b428-4512-9e49-715154406d4a@188.225.33.242:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=smotrim.ru&fp=firefox&pbk=hdmsl2g2p77anagklhyrshk64eugbc4zoxzjm6qastc&sid=a72e90b4&type=tcp&headerType=none#qoli_12
 vless://06285b43-b428-4512-9e49-715154406d4a@5.129.252.142:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=anycast-download.msemse.ru&fp=firefox&pbk=hfpiduqnqra-tg0600hsq2zybaoeqora64chl_xxzhy&sid=089727d3&type=tcp&headerType=none#qoli_34
-trojan://LYaEYwjN8LjWTRJdCCTzW7V6gK7atJVu@de-1.hysteria.ltd:9443?security=tls&sni=de-1.hysteria.ltd#%F0%9F%87%A9%F0%9F%87%AADE-94.103.173.70-0935
+trojan://LYaEYwjN8LjWTRJdCCTzW7V6gK7atJVu@de-1.hysteria.ltd:9443?security=tls&sni=de-1.hysteria.ltd#%F0%9F%87%A9%F0%9F%87%AADE-94.103.173.70-0955
