@@ -1,1 +1,2 @@
 vless://2edfd299-fd54-4056-9d79-3c99f19bdae1@132.243.223.227:2101?encryption=none&security=tls&sni=132-243-223-227.sslip.io&fp=chrome&insecure=0&allowInsecure=0&type=grpc&authority=&serviceName=fi-grpc-test&mode=gun#@ehsawn8
+vless://3adef6ff-e848-4c83-9578-2c29c0570698@panel.void-net.ir:2101?mode=auto&security=reality&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&pbk=oG-mE9ssIngF6wkzfq1ZCBAeEAW-B84rFQ03x2xU61Q&host=bale.ai&fp=chrome&spx=/d3b8378197c5500&type=xhttp&sni=bale.ai&sid=0336a68482#MTMVPN-915
