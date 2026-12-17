@@ -6,7 +6,6 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.25.120:22222?encryption=none
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.71.113:22222?encryption=none&security=none&type=tcp#🇫🇷139799 | ⚡️Telegram = t.me/SOSkeyNET
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.102.195:22222?encryption=none&security=none&type=tcp#@VPsave
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.240.232:22222?encryption=none&security=none&type=tcp#@VPsave
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.237.161.217:22222?encryption=none&security=none&type=tcp#🇫🇷245232 | ⚡️Telegram = t.me/SOSkeyNET
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.132.102.151:22222?encryption=none&security=none&type=tcp&headerType=none#@configprxy
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.135.165.4:22222?encryption=none&security=none&type=tcp#@VPsave
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.168.122.180:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
