@@ -10,6 +10,6 @@ vless://5bbb1543-fdb7-0009-86c3-317d1f465c1e@raaz.vsida.ir:22?security=&encrypti
 vless://9df8abae-763c-0007-90d1-1bb7955dbd9c@dev.rivenbrook.com:22?flow=&type=tcp&headerType=http&host=chatgpt.com&path=&security=none#@IRAN_V2RAY1
 vless://9df8abae-763c-000c-90d1-1bb7955dbd9c@raaz.vsida.ir:22?flow=&type=tcp&headerType=http&host=chess.com&path=&security=none#@IRAN_V2RAY1
 vless://9df8abae-763c-000e-90d1-1bb7955dbd9c@raaz.vsida.ir:22?flow=&type=tcp&headerType=http&host=chess.com&path=&security=none#@IRAN_V2RAY1
-trojan://40c89b10235c40321e7a3cef82b53a03@trs16.bolab.net:22?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-153.127.215.49-3581
-trojan://40c89b10235c40321e7a3cef82b53a03@trs17.bolab.net:22?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-153.127.203.108-3599
-trojan://40c89b10235c40321e7a3cef82b53a03@trs12.bolab.net:22?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-153.125.148.41-3930
+trojan://40c89b10235c40321e7a3cef82b53a03@trs16.bolab.net:22?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-153.127.215.49-3606
+trojan://40c89b10235c40321e7a3cef82b53a03@trs17.bolab.net:22?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-153.127.203.108-3624
+trojan://40c89b10235c40321e7a3cef82b53a03@trs12.bolab.net:22?security=tls#%F0%9F%87%AF%F0%9F%87%B5JP-153.125.148.41-3955
