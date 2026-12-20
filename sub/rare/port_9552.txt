@@ -1,1 +1,0 @@
-vless://52d4f520-cf49-4841-8f89-4d47b122499b@168.113.253.195:9552?mode=gun&security=tls&alpn=h2&encryption=none&authority=lt.ahuel.net&insecure=0&fp=chrome&type=grpc&serviceName=catalog-sync&allowInsecure=0&sni=lt-r.ahuel.net#MTMVPN-706
