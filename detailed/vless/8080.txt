@@ -1,4 +1,3 @@
-vless://e103ec4c-8ce5-4ba4-b511-cd05008b9249@65.109.210.149:8080?security=none&encryption=none&host=newde2.setmedia.ir&headerType=http&type=tcp&path=%2Fdigikala#%E2%9C%85%40vmessprotocol
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@pishdad.org:8080?path=/&security=none&encryption=none&host=tr-cd.sublink-vip2.com&type=ws#@VpnCostumer+|+بیا+تو+وصل+باش+💙
 vless://0058c215-ab1e-400c-a403-b5b2fda7e846@pishdad.org:8080?path=/&security=none&encryption=none&host=tr-cd.sublink-vip2.com&type=ws#TEL;Father_vpn
 vless://00f4ebcf-6bae-4eb2-9064-2a272e4d4875@cdn.melodyshopone2.ir:8080?path=/&security=none&encryption=none&host=cdn.melodyshopone2.ir&type=ws#@configforVPN
@@ -6,8 +5,6 @@ vless://02731ff6-d5e4-4436-9fbd-26950cfb5069@yoshidoshi.shadoww345.ir:8080?path=
 vless://0a75087f-9a8e-42ac-b704-a6dd64b6d4dd@95.182.98.58:8080?security=none&encryption=mlkem768x25519plus.native.0rtt.mcOhgDYTXIkSkPTCYXGaCxlucM_E0VfOttCkhwudIWc&host=tgju.org&headerType=http&type=tcp#@TEHRANARGO تلگرام
 vless://1737df47-a4b2-4096-9fc3-1d869aa50c08@104.21.48.1:8080?security=none&encryption=none&type=ws&host=cxrolvpn.freev2-edb.workers.dev&path=/S0dQP0TopmwsC1K3?ed=2560#CxrolVPN Free (1)
 vless://1737df47-a4b2-4096-9fc3-1d869aa50c08@104.21.64.1:8080?security=none&encryption=none&type=ws&host=cxrolvpn.freev2-edb.workers.dev&path=/AKzyeMv5F4RdKNLT?ed=2560#CxrolVPN Free (2)
-vless://1ea86880-a42a-4aa5-a8c7-7365596ce932@188.40.20.154:8080?flow=xtls-rprx-vision&fp=chrome&pbk=TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k&security=reality&sid=02b5f434b264&sni=beta.www.cloudflare.com&spx=/7b6a8482db13233&support-x25519mlkem768=true#@fastkanfig
-vless://1ea86880-a42a-4aa5-a8c7-7365596ce932@gormesabzi.jafarghasemiturkk.ir:8080?security=reality&encryption=none&pbk=TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k&headerType=none&fp=chrome&spx=/7b6a8482db13233&type=tcp&flow=xtls-rprx-vision&sni=beta.www.cloudflare.com&sid=02b5f434b264#🇩🇪249397 | ⚡️Telegram = t.me/SOSkeyNET
 vless://1ea86880-a42a-4aa5-a8c7-7365596ce932@leviko-de2418.shopingggg.ir:8080?security=reality&encryption=none&pbk=TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k&headerType=none&fp=chrome&spx=/7b6a8482db13233&type=tcp&flow=xtls-rprx-vision&sni=beta.www.cloudflare.com&sid=02b5f434b264#@monix_shop8 🇩🇪
 vless://2500e602-671c-4654-a602-c518b7282167@104.19.173.68:8080?security=none&encryption=none&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&type=ws#✧𝗝𝗼𝗶𝗻 ➠ @v2raymelliii✧
 vless://27adf238-8358-482a-b72f-b3139d497cf3@fa.mehranpccomp.com:8080?mode=stream-one&security=reality&encryption=none&extra={"xPaddingBytes":"1-32","xPaddingObfsMode":true,"xPaddingMethod":"tokenish"}&pbk=KHABFK7MKq5lTLc4fIx8VN0F5qkYtExdP-kpn_g_RV0&host=games.bazitory.com&fp=chrome&type=xhttp&sni=aparat.com&sid=3c343e3610846327#@V2ray_confiig
@@ -17,9 +14,9 @@ vless://27adf238-8358-482a-b72f-b3139d497cf3@gpu.mehranpccomp.com:8080?mode=stre
 vless://27adf238-8358-482a-b72f-b3139d497cf3@gpu.mehranpccomp.com:8080?mode=stream-one&security=reality&encryption=none&extra={"xPaddingBytes":"1-32","xPaddingObfsMode":true,"xPaddingMethod":"tokenish"}&pbk=KHABFK7MKq5lTLc4fIx8VN0F5qkYtExdP-kpn_g_RV0&host=games.bazitory.com&fp=chrome&type=xhttp&sni=aparat.com&sid=5c2b610c2abc2e94#[19602] - Telegram : @configraygan
 vless://2b8588f9-ae0f-4ed7-a250-273f10827230@fdn10.code-academy.ir:8080?security=reality&encryption=none&pbk=tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=eb11f7630faaaf60#@appsooner کانال تلگرام 🕊️
 vless://2e409cdc-d0c9-4fc0-b285-9371034b8002@1.call-me-seyed.ir:8080?path=/&security=none&encryption=none&type=ws#TEL;Father_vpn
-vless://30015d0e-c436-427f-81a7-cf00eb383586@gormesabzi.jafarghasemiturkk.ir:8080?security=reality&encryption=none&pbk=TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k&headerType=none&fp=chrome&type=tcp&sni=beta.www.cloudflare.com&sid=02b5f434b264#@NexGozar | 4
 vless://309ce518-e443-45bc-ad47-dcd7b1e8a6db@ang-el.ir:8080?mode=auto&path=/&security=reality&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&pbk=VkjNuOP5jrX1d7bhWoYZK6k-7OQTXkdiOyCHzQuiJXA&host=vipmhfg.xyz&fp=chrome&spx=/95f0273927e1699&type=xhttp&sni=dash.cloudflare.com&sid=11780f#@ange1Vpn کانال تلگرام ما
 vless://329c4c9a-f3c4-44b7-806e-e92c3b8793b0@zibanabz.jonsonvip.ir:8080?security=reality&encryption=none&pbk=aiFPeLurQNAOYZhwdXsYwxCxBgw6qg8rt0UvdrdNPTY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=digikala.com&sid=ed516450fce897dd#@Net2ray
+vless://3e06b1db-2efb-446e-ba2d-68850dfd2f9d@104.26.13.31:8080?sni=ip.sb&type=ws&host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev&path=/#🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬
 vless://3faae6da-fc2e-42b1-b21c-a7797ec796ee@ao7ntq71fb04.dop72.com:8080?encryption=none&security=none&type=tcp&headerType=http&host=dynu.com&path=/digikala#@VPsave
 vless://40b7d140-2ae6-4ef5-a1bd-46c430bf89ab@cdn.melodyshopone2.ir:8080?path=/&security=none&encryption=none&host=cdn.melodyshopone2.ir&type=ws#@configforVPN
 vless://4eb6facf-58d3-4fd9-8fe7-e98f24e47c55@ao7ntq71fb04.dop72.com:8080?security=&encryption=none&host=newde2.setmedia.ir&headerType=http&type=tcp#🇩🇪 | 𝗚𝗘𝗥𝗠𝗔𝗡𝗬 | 𝗙𝗔𝗦𝗧 🚀
@@ -54,7 +51,6 @@ vless://aa53bec2-c63f-488f-a67e-70b076a2b1a0@pnl.tiop.site:8080?security=reality
 vless://b1a1fb9d-a72e-4ac0-8c1e-aa05256f0855@[2a01:4f8:1c18:4078::1]:8080?security=none&encryption=none&host=www.icloud.com&headerType=http&type=tcp#@Alfred_Config
 vless://b3ee68a7-2685-4cb1-b178-ae8dde77988a@31.15.17.161:8080?security=none&encryption=mlkem768x25519plus.native.0rtt.VGtB91rh1byBPPPkM6hjgQnDcMJWO1oAqe6CV4hD6G0&host=tgju.org&headerType=http&type=tcp#@v2ray_configs_pools
 vless://be32aec6-9dde-4365-b574-2e0023462084@141.11.45.214:8080?path=/&security=none&encryption=none&host=net.hostingdata.ir&type=ws#Brayirani
-vless://c1557033-1c5e-4caf-8143-1246e657f4bc@n3.topingr.ir:8080?encryption=none&security=reality&type=tcp&headerType=none&sni=www.tgju.org&fp=chrome&pbk=SAW3BGJNg72vtXHswOafte0QqaIEjM1dD1vZahkwJlk&sid=73693dea6faae051#🇩🇪249403 | ⚡️Telegram = t.me/SOSkeyNET
 vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?flow=xtls-rprx-vision&encryption=none&security=tls&sni=direct.tkteam-shop.com&fp=chrome&type=tcp&headerType=none#🇩🇪All³ | @BigSmoke_Config
 vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?flow=xtls-rprx-vision&type=tcp&headerType=none&security=tls&sni=direct.tkteam-shop.com&fp=chrome#@IRAN_V2RAY1
 vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?flow=xtls-rprx-vision&type=tcp&headerType=none&security=tls&sni=direct.tkteam-shop.com&fp=chrome#🇩🇪@IRAN_V2RAY1
@@ -64,7 +60,6 @@ vless://df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f@zibanabz.jonsonvip.ir:8080?security
 vless://e103ec4c-8ce5-4ba4-b511-cd05008b9249@65.109.210.149:8080?security=none&encryption=none&host=newde2.setmedia.ir&headerType=http&type=tcp#@V2ray_Alpha🏘️ 2
 vless://e103ec4c-8ce5-4ba4-b511-cd05008b9249@65.109.210.149:8080?security=none&encryption=none&host=newde2.setmedia.ir&headerType=http&type=tcp#@V2rayng_Fast
 vless://e103ec4c-8ce5-4ba4-b511-cd05008b9249@65.109.210.149:8080?security=none&encryption=none&host=newde2.setmedia.ir&headerType=http&type=tcp#@meliproxyy
-vless://e8ded7a6-7d8f-47ab-87b6-5f153dd84b38@107.161.174.84:8080?security=none&encryption=mlkem768x25519plus.native.0rtt.GXm2hmwl_DzB8P_rQu7KCwfKIs-i_Oslg5X__qwahGA&host=tgju.org&headerType=http&type=tcp#30gigtelegram:@pirozi_ArGaP
 vless://e8ded7a6-7d8f-47ab-87b6-5f153dd84b38@107.161.174.84:8080?security=none&encryption=mlkem768x25519plus.native.0rtt.GXm2hmwl_DzB8P_rQu7KCwfKIs-i_Oslg5X__qwahGA&host=tgju.org&headerType=http&type=tcp#@vmess_ir
 vless://ee0647e1-50db-4285-8911-86ecc3d324fb@176.117.107.13:8080?security=&encryption=mlkem768x25519plus.native.0rtt.9dYU8aM8dzA5-4FTvTffGSedwDK1-LAocO8-rEWdFjM&host=tgju.org&headerType=http&type=tcp#@v2ray313 کانالمون 🧿
 vless://ee0647e1-50db-4285-8911-86ecc3d324fb@176.117.107.13:8080?security=none&encryption=mlkem768x25519plus.native.0rtt.9dYU8aM8dzA5-4FTvTffGSedwDK1-LAocO8-rEWdFjM&host=tgju.org&headerType=http&type=tcp#@bored_vpn🍓
