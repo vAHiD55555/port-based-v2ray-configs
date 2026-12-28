@@ -1,8 +1,7 @@
 vless://0d7fc4a8-3333-4bdd-ac2c-6556d0a0df13@153.76.112.172:9090?security=&encryption=none&host=tgju.org&headerType=http&type=tcp#@Capoit
 vless://0d7fc4a8-3333-4bdd-ac2c-6556d0a0df13@153.76.112.172:9090?security=&encryption=none&host=tgju.org&headerType=http&type=tcp#@v2ray_configs_pools
 vless://6562c4bb-4feb-4b23-ae63-53ee4aa473aa@2.144.4.229:9090?security=none&encryption=none&headerType=http&type=tcp#@KAFING_2
-vless://671b54cb-4623-49b6-9953-8a00417fa533@nl.irsrv.com:9090?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=nl.irsrv.com&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=nl.irsrv.com#♾️𝗝𝗼𝗶𝗻➠🆔️ @ATLAS_V2VPN | 739
-vless://d9f4bcb7-d0cf-49e9-9009-f275852df5ee@62.60.223.109:9090?encryption=none&security=none&type=tcp#🇮🇷139735 | ⚡️Telegram = t.me/SOSkeyNET
+vless://671b54cb-4623-49b6-9953-8a00417fa533@nl.irsrv.com:9090?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=nl.irsrv.com&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=nl.irsrv.com#вҷҫпёҸрқ—қрқ—јрқ—¶рқ—»вһ рҹҶ”пёҸ @ATLAS_V2VPN | 739
+vless://d9f4bcb7-d0cf-49e9-9009-f275852df5ee@62.60.223.109:9090?encryption=none&security=none&type=tcp#рҹҮ®рҹҮ·139735 | вҡЎпёҸTelegram = t.me/SOSkeyNET
 vmess://eyJhZGQiOiJJci53YnpvLmlyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImJlMzAwMDVjLWYyMDEtNDk0Yy05NDYyLWIyMmU1OTVhNjFiOSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiOTA5MCIsInBzIjoi8J+HufCfh7cgfCBUVU5ORUwg4pyXNCB1YnpVNDA1eSAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-vmess://eyJhZGQiOiJJci53YnpvLmlyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImJlMzAwMDVjLWYyMDEtNDk0Yy05NDYyLWIyMmU1OTVhNjFiOSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiOTA5MCIsInBzIjoiZmlsZW1iYWQtNTQ1Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
 ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M@141.164.45.187:9090#%3E%3E%40shadowproxy66%3A%3AKR
