@@ -1,15 +1,9 @@
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.8.213:22222?security=none&encryption=none&headerType=none&type=tcp#@leviconfigs🪐-12
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.39.154.42:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.37.8.213:22222?security=none&encryption=none&headerType=none&type=tcp#@leviconfigsрҹӘҗ-12
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@13.43.225.154:22222?encryption=none&security=none&type=tcp#@VPsave
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.71.113:22222?encryption=none&security=none&type=tcp#🇫🇷139799 | ⚡️Telegram = t.me/SOSkeyNET
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.173.211:22222?security=&encryption=none&headerType=none&type=tcp#@ConfigV2RayNG
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.236.62.100:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.171.50.92:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.41.235:22222?encryption=none&security=none&type=tcp#🇬🇧249906 | ⚡️Telegram = t.me/v2ray_configs_pools
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.11.185.158:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.71.113:22222?encryption=none&security=none&type=tcp#рҹҮ«рҹҮ·139799 | вҡЎпёҸTelegram = t.me/SOSkeyNET
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.10.41.235:22222?encryption=none&security=none&type=tcp#рҹҮ¬рҹҮ§249906 | вҡЎпёҸTelegram = t.me/v2ray_configs_pools
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.27.169:22222?encryption=none&security=none&type=tcp#@VPsave
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.177.158.16:22222?encryption=none&security=none&type=tcp#(S102)🇬🇧t.me/v2ray_configs_pools
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.24.54.216:22222?encryption=none&security=none&type=tcp#@V2rayNPVTConfig
+vless://e4514801-0d5a-42ba-869f-39bd605aef9e@35.177.158.16:22222?encryption=none&security=none&type=tcp#(S102)рҹҮ¬рҹҮ§t.me/v2ray_configs_pools
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@52.47.141.56:22222?encryption=none&security=none&type=tcp#@VPsave
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.169.49.13:22222?encryption=none&security=none&type=tcp#%3E%3E%40PrivateVPNs%3A%3AGB
 trojan://telegram-id-directvpn@3.145.14.67:22222?security=tls&sni=trj.rollingnext.co.uk#%F0%9F%87%BA%F0%9F%87%B8US-3.145.14.67-1958
