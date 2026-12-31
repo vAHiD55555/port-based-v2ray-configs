@@ -1,0 +1,2 @@
+vless://a7a82991-7a08-483f-9809-bfd0dcca5966@185.252.151.140:24613?security=&encryption=mlkem768x25519plus.native.0rtt.qjtsIAPOG-gNL00WeQyS2m4h0AreG3qjL0rmZXJylHM&headerType=none&type=tcp#@V2rayNPVTConfig
+vless://a7a82991-7a08-483f-9809-bfd0dcca5966@185.252.151.140:24613?security=&encryption=mlkem768x25519plus.native.0rtt.qjtsIAPOG-gNL00WeQyS2m4h0AreG3qjL0rmZXJylHM&headerType=none&type=tcp#@VPsave
