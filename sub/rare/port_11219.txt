@@ -1,0 +1,2 @@
+vless://39b40e75-1c48-5459-d979-bb7d20472a54@lu1.hyperlinklt.com:11219?encryption=none&flow=xtls-rprx-vision&security=tls&sni=lu1.hyperlinklt.com&fp=chrome&alpn=h2,http/1.1&type=tcp&headerType=none#Channel : @Daily_Configs
+vless://39b40e75-1c48-5459-d979-bb7d20472a54@lu2.hyperlinklt.com:11219?encryption=none&flow=xtls-rprx-vision&security=tls&sni=lu2.hyperlinklt.com&fp=chrome&alpn=h2,http/1.1&type=tcp&headerType=none#Channel : @Daily_Configs
